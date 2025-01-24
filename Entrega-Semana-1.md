@@ -15,7 +15,7 @@ Acceso al acta de constitución del proyecto:
 ## 3. Tablero del proyecto
 
 Link al tablero del proyecto con las actividades del equipo:
-* [Tablero del proyecto]()
+* [Tablero del proyecto](https://github.com/users/asmeneses/projects/5/views/1)
 
 ## 4. Video Entrega
 
