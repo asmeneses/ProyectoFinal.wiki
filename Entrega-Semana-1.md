@@ -10,7 +10,7 @@ Acceso al tablero en Jira con las épicas y features de alto nivel del proyecto:
 ## 2. Acta de constitución
 
 Acceso al acta de constitución del proyecto:
-* [Acta de constitución](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ERWrWI7-8dpEtzVjCs2v24cBQqNZHDdwp0nOq8bpKU7mlQ?e=1JNHFY)
+* [Acta de constitución](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ERWrWI7-8dpEtzVjCs2v24cBQqNZHDdwp0nOq8bpKU7mlQ?e=RIpohW)
 
 ## 3. Tablero del proyecto
 
