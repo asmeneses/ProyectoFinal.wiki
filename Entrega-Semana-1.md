@@ -20,4 +20,4 @@ Link al tablero del proyecto con las actividades del equipo:
 ## 4. Video Entrega
 
 Link al video con lo realizado en la entrega de la semana 1
-* [Video Entrega 1]()
+* [Video Entrega 1](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EV2B16vrpQlClp2tcnw7ZeEBBwPT8jJtp3_dZI2xeOgZAw)
