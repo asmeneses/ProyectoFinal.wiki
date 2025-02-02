@@ -28,7 +28,7 @@ Link al documento con la visión de arquitectura
 
 Link al tablero del proyecto con las actividades del equipo distribuidas entre los integrantes:
 * [Tablero del proyecto (GitHUb)](https://github.com/users/asmeneses/projects/5/views/1)
-* [Tablero del proyecto (Jira)](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
+* [Board del proyecto (Jira)](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
 
 
 ## 6. Video Entrega
