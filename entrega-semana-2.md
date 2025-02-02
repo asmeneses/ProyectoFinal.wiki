@@ -11,7 +11,7 @@ Link de acceso al documento del alcance con las EDT en formato tabular y árbol.
 
 Acceso a la hoja de trabajo con objetivos, restricciones,  requisitos de calidad  e historias de arquitectura en la plataforma escogida (Jira):
 * [Hoja de trabajo](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Hoja%20de%20trabajo%20con%20objetivos.pdf?csf=1&web=1&e=FP42zV)
-* [Board del proyecto (Jira)](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
+* [Board del proyecto (Jira) - Backlog de arquitectura](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
 
 
 ## 3. Documento de estrategia de pruebas
