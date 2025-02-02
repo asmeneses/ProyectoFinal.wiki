@@ -36,4 +36,4 @@ Link al tablero del proyecto con las actividades del equipo distribuidas entre l
 ## 6. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 2
-* [Video Entrega 2](https://uniandes-my.sharepoint.com/:v:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Semana%202%20sustentaci%C3%B3n%20-%20Grupo%2013.mp4?csf=1&web=1&e=brCfu6)
+* [Video Entrega 2](https://uniandes.voicethread.com/myvoice/thread/29845183)
