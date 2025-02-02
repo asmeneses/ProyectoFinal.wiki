@@ -16,7 +16,7 @@ Acceso a la hoja de trabajo con objetivos, restricciones,  requisitos de calidad
 ## 3. Documento de estrategia de pruebas
 
 Link al documento de estrategia de pruebas
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Estrategia%20de%20Pruebas.pdf?csf=1&web=1&e=cf7aDj)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Estrategia%20de%20Pruebas.pdf?csf=1&web=1&e=0d67ca)
 
 
 ## 4. Visión de arquitectura
