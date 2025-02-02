@@ -33,4 +33,4 @@ Link al tablero del proyecto con las actividades del equipo distribuidas entre l
 ## 6. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 2
-* [Video Entrega 2]())
+* [Video Entrega 2]()
