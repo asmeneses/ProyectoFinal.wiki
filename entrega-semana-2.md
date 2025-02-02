@@ -3,7 +3,8 @@
 ## 1. Documento del alcance
 
 Link de acceso al documento del alcance con las EDT en formato tabular y árbol.
-* [Documento alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Estructura%20de%20Desglose%20del%20Trabajo%20(EDT).pdf?csf=1&web=1&e=OaSuR9)
+* [Documento alcance Tabular](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%202/Estructura%20de%20Desglose%20del%20Trabajo%20(EDT).pdf?csf=1&web=1&e=OaSuR9)
+* [Documento alcance Árbol](https://miro.com/app/board/uXjVLlB6rfI=/)
 
 
 ## 2. Hoja de trabajo
