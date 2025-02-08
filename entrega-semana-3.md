@@ -1,0 +1,37 @@
+# Entrega:
+
+## 1. Hoja de trabajo
+
+Acceso a la hoja de trabajo con escenarios de calidad para los requisitos definidos para el proyecto:
+* [Hoja de trabajo]()
+
+
+## 2. Tablero JIRA
+
+Acceso al tablero JIRA con historias de usuario de alto nivel funcional e historias de arquitectura detalladas.
+* [Tablero JIRA - Backlog](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
+
+
+## 3. Estrategia de pruebas
+
+Link al documento de estrategia de pruebas refinado
+* [Estrategia de pruebas]()
+
+
+## 4. Documento definición frameworks y ambientes
+
+Link al documento de entrega de la semana junto con la definición de frameworks y ambientes
+* [Entrega 3 - Frameworks y ambientes]()
+
+
+## 5. Tablero del proyecto
+
+Link al tablero del proyecto con las actividades de la semana 3 distribuidas entre los integrantes del equipo:
+* [Tablero del proyecto (GitHUb)](https://github.com/users/asmeneses/projects/5/views/1)
+* [Board del proyecto (Jira)](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
+
+
+## 6. Video Entrega
+
+Link al video de evidencia con lo realizado en la entrega de la semana 3
+* [Video Entrega 3]()
