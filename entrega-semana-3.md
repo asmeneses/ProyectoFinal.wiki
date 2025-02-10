@@ -10,6 +10,7 @@ Acceso a la hoja de trabajo con escenarios de calidad para los requisitos defini
 
 Acceso al tablero JIRA con historias de usuario de alto nivel funcional e historias de arquitectura detalladas.
 * [Tablero JIRA - Backlog](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
+* [Evidencia de video planning poker](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EXzDEU9BfuREt70Gnjy8mjkB45u2XG679PA_Q724abB9tA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yKiUgq)
 
 
 ## 3. Estrategia de pruebas
