@@ -3,7 +3,7 @@
 ## 1. Hoja de trabajo
 
 Acceso a la hoja de trabajo con escenarios de calidad para los requisitos definidos para el proyecto:
-* [Hoja de trabajo]()
+* [Hoja de trabajo](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%203/Hoja%20de%20trabajo%20con%20objetivos.pdf?csf=1&web=1&e=Jx5cNv)
 
 
 ## 2. Tablero JIRA
@@ -16,7 +16,7 @@ Acceso al tablero JIRA con historias de usuario de alto nivel funcional e histor
 ## 3. Estrategia de pruebas
 
 Link al documento de estrategia de pruebas refinado
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%203/Estrategia%20de%20Pruebas.pdf?csf=1&web=1&e=l1Kej5)
 
 
 ## 4. Documento definición frameworks y ambientes
