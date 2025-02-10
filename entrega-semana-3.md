@@ -4,6 +4,7 @@
 
 Acceso a la hoja de trabajo con escenarios de calidad para los requisitos definidos para el proyecto:
 * [Hoja de trabajo](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%203/Hoja%20de%20trabajo%20con%20objetivos.pdf?csf=1&web=1&e=Jx5cNv)
+* [Calculo de velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/l_mendozah_uniandes_edu_co/EYthoYWtueFFhMcnYA1_4VIBzSWz0_wOtmd8U2FUr6_KJg?e=Y1zOn8)
 
 
 ## 2. Tablero JIRA
