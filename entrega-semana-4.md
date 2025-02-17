@@ -11,7 +11,7 @@ Acceso a la hoja de trabajo con Modelos de arquitectura, diseño detallado de ar
 ## 2. Refinamiento estrategia de pruebas
 
 Link al documento de estrategia de pruebas refinado.
-* [Estrategia de pruebas refinada]()
+* [Estrategia de pruebas refinada](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETx_Yic36TBAua_vpqaxjxYBhUjpJhZ7CxmAskGWiw5gbQ?e=8Ps72c)
 
 
 ## 3. Tablero del proyecto
