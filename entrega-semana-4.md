@@ -18,7 +18,6 @@ Link al documento de estrategia de pruebas refinado.
 
 Link al tablero del proyecto con las actividades de la semana 3 distribuidas entre los integrantes del equipo:
 * [Tablero del proyecto (GitHUb)](https://github.com/users/asmeneses/projects/5/views/1)
-* [Board del proyecto (Jira)](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/backlog?epics=visible&selectedIssue=PFDMC-36)
 
 
 ## 4. Video Entrega
