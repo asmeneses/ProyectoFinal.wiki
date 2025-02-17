@@ -3,7 +3,9 @@
 ## 1. Hoja de trabajo
 
 Acceso a la hoja de trabajo con Modelos de arquitectura, diseño detallado de arquitectura y diseño del experimento de arquitectura.
-* [Hoja de trabajo]()
+* [Hoja de trabajo](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbWE4itqSP1JkZO4221ILOQBp31hjmc_QTgptMeggszHCQ?e=mYpr1E)
+* [Avance diseño experimento 1](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ESMnmOlOOXRHtJ424dnIjr8BvyLydYsB5HPZfyzeTGiOnw?e=XcQS5U)
+* [Avance diseño experimento 2](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ES2M7mU_6mxAmkmQanCUs9ABzEkNeDiSqwJVSGlHbHTgiA?e=VdQNbH)
 
 
 ## 2. Refinamiento estrategia de pruebas
