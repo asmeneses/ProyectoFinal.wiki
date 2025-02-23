@@ -4,14 +4,14 @@
 
 Acceso a la hoja de trabajo con Modelos de arquitectura, diseño detallado de arquitectura y diseño del experimento de arquitectura.
 * [Hoja de trabajo (Modelos, tácticas y patrones de arquitectura)]()
-* [Diseño final experimento 1]()
-* [Diseño final experimento 2]()
+* [Diseño final experimento 1](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%205/Dise%C3%B1o%20del%20experimento%20-%20Grupo%2013%20-%20seguridad%20(autenticaci%C3%B3n).pdf?csf=1&web=1&e=tF3Ual)
+* [Diseño final experimento 2](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%205/Dise%C3%B1o%20del%20experimento%20-%20Grupo%2013%20-%20Disponibilidad%20(Registro%20Proveedores).pdf?csf=1&web=1&e=mOMonR)
 
 
 ## 2. Refinamiento estrategia de pruebas
 
 Link al documento de estrategia de pruebas refinado.
-* [Estrategia de pruebas refinada](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETx_Yic36TBAua_vpqaxjxYBhUjpJhZ7CxmAskGWiw5gbQ?e=8Ps72c)
+* [Estrategia de pruebas refinada](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%205/Estrategia%20de%20Pruebas%20-%20semana%205.pdf?csf=1&web=1&e=AxzFca)
 
 
 ## 3. Tablero del proyecto
