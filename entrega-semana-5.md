@@ -23,4 +23,4 @@ Link al tablero del proyecto con las actividades de la semana 5 distribuidas ent
 ## 4. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 5
-* [Video Entrega 5]()
+* [Video Entrega 5](https://uniandes.voicethread.com/myvoice/thread/29993960)
