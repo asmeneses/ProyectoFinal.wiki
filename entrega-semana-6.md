@@ -14,19 +14,19 @@ Link al prototipo en Figma con el avance de las versiones Web y Móvil
 *[Prototipo versión Móvil (Clientes)]()
 *[Prototipo versión Móvil (Ventas)]()
 
-## 2. Documento de arquitectura ajustado
+## 3. Documento de arquitectura ajustado
 
 Link al documento de arquitectura refinado en base al desarrollo de los experimentos.
 * [Documento de arquitectura]()
 
 
-## 3. Tablero del proyecto
+## 4. Tablero del proyecto
 
 Link al tablero del proyecto con las actividades de la semana 6 distribuidas entre los integrantes del equipo:
 * [Tablero del proyecto (GitHUb)](https://github.com/users/asmeneses/projects/5/views/1)
 
 
-## 4. Video Entrega
+## 5. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 6
 * [Video Entrega 6]()
