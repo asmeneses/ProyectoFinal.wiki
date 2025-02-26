@@ -3,7 +3,7 @@
 ## 1. Avance de la ejecución de los experimentos de arquitectura
 
 Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR.
-* [Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR)]()
+* [Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR]()
 * [Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR]()
 
 ## 2. Avances del prototipo versión web/móvil
