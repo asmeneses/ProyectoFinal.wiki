@@ -6,15 +6,15 @@ Avance de la ejecución de los experimentos de arquitectura sobre validación de
 * [Repositorio servicio proveedores](https://github.com/personal-projects-luismh92/sgil-proveedores-service)
 * [Repositorio servicio monitoreo](https://github.com/personal-projects-luismh92/sgil-monitoreo-service)
 * [Repositorio colmo for services](https://github.com/personal-projects-luismh92/common-for-services)
-* [Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR]()
+* [Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR](https://uniandes-my.sharepoint.com/:p:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%206/Analisis%20de%20resultados%20y%20justificaci%C3%B3n%20de%20dise%C5%84o%20%20de%20las%20decisiones%20de%20dise%C5%84o-%20HU-10.1.8.pptx?d=wb88d91b71213416f854fcc0b1aa262e3&csf=1&web=1&e=KXg7UI)
 
 ## 2. Avances del prototipo versión web/móvil
 
 Link al prototipo en Figma con el avance de las versiones Web y Móvil
 
-*[Prototipo versión Web]()
 *[Prototipo versión Móvil (Clientes)]()
 *[Prototipo versión Móvil (Ventas)]()
+*[Prototipo versión Web]()
 
 ## 3. Documento de arquitectura ajustado
 
