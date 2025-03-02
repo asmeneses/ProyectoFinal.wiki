@@ -12,9 +12,9 @@ Avance de la ejecución de los experimentos de arquitectura sobre validación de
 
 Link al prototipo en Figma con el avance de las versiones Web y Móvil
 
-*[Prototipo versión Móvil (Clientes)]()
-*[Prototipo versión Móvil (Ventas)]()
-*[Prototipo versión Web]()
+*[Prototipo versión Móvil (Clientes)](https://www.figma.com/proto/E6d0h7TxgLJwz4lDAprzGy/Proyecto-Integrador-1?node-id=0-1&t=UjMXE42wVz16esgJ-1)
+*[Prototipo versión Móvil (Ventas)](https://www.figma.com/design/E6d0h7TxgLJwz4lDAprzGy/Proyecto-Integrador-1?node-id=61-773&t=RmirAjXzAq9GEkgF-1)
+*[Prototipo versión Web](https://www.figma.com/design/E6d0h7TxgLJwz4lDAprzGy/Proyecto-Integrador-1?node-id=61-773&t=RmirAjXzAq9GEkgF-1)
 
 ## 3. Documento de arquitectura ajustado
 
