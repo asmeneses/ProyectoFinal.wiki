@@ -21,7 +21,7 @@ Link al prototipo en Figma con el avance de las versiones Web y Móvil
 ## 3. Documento de arquitectura ajustado
 
 Link al documento de arquitectura refinado en base al desarrollo de los experimentos.
-* [Documento de arquitectura]()
+* [Documento de arquitectura](https://uniandes-my.sharepoint.com/:p:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-1/semana%206/Patrones%20y%20tacticas.pptx?d=wc670fbbc14c44bde87cd37713e6391bb&csf=1&web=1&e=ZheVzS)
 
 
 ## 4. Tablero del proyecto
