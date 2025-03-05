@@ -26,14 +26,19 @@ Link al prototipo en Figma de las versiones Web y Móvil
 Link al documento de arquitectura refinado en base al desarrollo y resultado de los experimentos.
 * [Documento de arquitectura]()
 
+## 4. Versión inicial del plan de trabajo Proyecto Final 2
 
-## 4. Tablero del proyecto
+* [Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto 
+Final 2]()
+* [Avanzar en la versión inicial del detalle de historias de usuario refinadas para el Sprint 1 del Proyecto II]()
+
+## 5. Tablero del proyecto
 
 Link al tablero del proyecto con las actividades de la semana 7 distribuidas entre los integrantes del equipo:
 * [Tablero del proyecto (GitHUb)](https://github.com/users/asmeneses/projects/5/views/1)
 
 
-## 5. Video Entrega
+## 6. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 7
 * [Video Entrega 7]()
