@@ -19,6 +19,7 @@ Link al prototipo en Figma de las versiones Web y Móvil
 * [Figma versión Móvil (Ventas)](https://www.figma.com/design/E6d0h7TxgLJwz4lDAprzGy/Proyecto-Integrador-1?node-id=33-2&t=RmirAjXzAq9GEkgF-1)
 * [Prototipo versión Web]()
 * [Figma versión Web](https://www.figma.com/design/E6d0h7TxgLJwz4lDAprzGy/Proyecto-Integrador-1?node-id=61-773&t=RmirAjXzAq9GEkgF-1)
+* [Video de la navegación por las funcionalidades de la aplicación en las versiones Móvil y Web]()
 
 ## 3. Documento de arquitectura ajustado
 
