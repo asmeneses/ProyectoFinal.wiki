@@ -37,4 +37,4 @@ Link al tablero del proyecto con las actividades de la semana 7 distribuidas ent
 ## 6. Video Entrega
 
 Link al video de evidencia con lo realizado en la entrega de la semana 7
-* [Video Entrega 7]()
+* [Video Entrega 7](https://uniandes.voicethread.com/myvoice/thread/30063295/170011458)
