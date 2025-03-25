@@ -14,3 +14,5 @@ Repositorios
 * Velocity chart
 * Value chart
 * Evidencias de estrategias Devops
+* Code coverage chart
+* Retrospectiva
