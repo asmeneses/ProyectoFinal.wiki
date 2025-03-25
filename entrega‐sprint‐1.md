@@ -9,7 +9,7 @@ Repositorios
 * [Gestion de vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service)
 * [Pruebas Automatizadas E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
 
-Evidencias (https://www.coursera.org/learn/miso-proyecto-2/lecture/p2OQV/entregas-semanales)
+[Evidencias](https://www.coursera.org/learn/miso-proyecto-2/lecture/p2OQV/entregas-semanales)
 * Burndown Chart
 * Velocity chart
 * Value chart
