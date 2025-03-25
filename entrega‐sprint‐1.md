@@ -8,5 +8,3 @@ Repositorios
 * [Gestion de inventario](https://github.com/personal-projects-luismh92/sgil-inventario-service)
 * [Gestion de vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service)
 * [Pruebas Automatizadas E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
-* 
-* 
