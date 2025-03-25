@@ -4,7 +4,7 @@ Repositorios
 * [Celery Service](https://github.com/personal-projects-luismh92/sgil-celery-service)
 * [Monitoreo](https://github.com/personal-projects-luismh92/sgil-monitoreo-service)
 * [Gestion de Proveedores](https://github.com/personal-projects-luismh92/sgil-proveedores-service)
-* [Gestion de usuarios] (https://github.com/personal-projects-luismh92/sgil-usuarios-service)
+* [Gestion de usuarios](https://github.com/personal-projects-luismh92/sgil-usuarios-service)
 * 
 * 
 * 
