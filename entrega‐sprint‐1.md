@@ -1,4 +1,4 @@
-[Flujo de trabajo Git Flow](https://github.com/personal-projects-luismh92/Flujo-De-Trabajo)
+[Flujo de trabajo Git Flow](https://github.com/asmeneses/ProyectoFinal/wiki/Flujo-De-Trabajo)
 
 Repositorios
 
