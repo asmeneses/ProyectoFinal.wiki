@@ -1,7 +1,7 @@
 Ramas Principales
-*main: Rama principal utilizada para versiones estables del MVP (Producto Mínimo Viable).
+* main: Rama principal utilizada para versiones estables del MVP (Producto Mínimo Viable).
 
-*develop: Rama de desarrollo donde se integran y prueban nuevas funcionalidades antes de pasar a main
+* develop: Rama de desarrollo donde se integran y prueban nuevas funcionalidades antes de pasar a main
 
 Ramas Secundarias
 * feature/{nombre}
