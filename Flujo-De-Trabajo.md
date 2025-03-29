@@ -11,6 +11,8 @@ Ramas Secundarias
 
 Flujo de Trabajo implementacion
 
+<img src="https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2631" width="600">
+
     Desarrollar una nueva funcionalidad
 
         git checkout develop
