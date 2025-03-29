@@ -1,7 +1,7 @@
 [Flujo de trabajo Git Flow](https://github.com/asmeneses/ProyectoFinal/wiki/Flujo-De-Trabajo)
 
 Repositorios
-
+* [Infraestructura como código (IaC)](https://github.com/personal-projects-luismh92/sgil-terraform-infra/settings/access)
 * [Libreria common services](https://github.com/personal-projects-luismh92/common-for-services)
 * [Celery Service](https://github.com/personal-projects-luismh92/sgil-celery-service)
 * [Monitoreo](https://github.com/personal-projects-luismh92/sgil-monitoreo-service)
