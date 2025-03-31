@@ -16,7 +16,7 @@ Repositorios
 * [Burndown Chart](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/reports/burndown?source=sidebar)
 * [Velocity chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%201/Graficas%20Progreso%20Entrega.xlsx?d=w3ef63c6bb94c40b0a995827675b5ffe6&csf=1&web=1&e=2zCwtt&nav=MTVfe0M1NDRGNTc5LTc0NTItNEZDRi05MzJBLThDQTcwNUNDMUVGN30)
 * [Value chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%201/Graficas%20Progreso%20Entrega.xlsx?d=w3ef63c6bb94c40b0a995827675b5ffe6&csf=1&web=1&e=UXJ4E4&nav=MTVfezQxODRDNUZFLTA4RjctNEUzQy1CNTc0LTQ0RkIzMUY1QTc5NX0)
-* Evidencias de estrategias Devops
+* [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
 * Evidencia del video semana 1
 
 Parametrización de integración continua / despliegue continuo
