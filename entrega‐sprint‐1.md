@@ -1,5 +1,5 @@
-[Carpeta de semana 2 con evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EsecZZl6yZJOvquOwKECK90B6SVL36oDIP2o5mfwQJy8gw)
-[Flujo de trabajo Git Flow](https://github.com/asmeneses/ProyectoFinal/wiki/Flujo-De-Trabajo)
+* [Carpeta de semana 2 con evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EsecZZl6yZJOvquOwKECK90B6SVL36oDIP2o5mfwQJy8gw)
+* [Flujo de trabajo Git Flow](https://github.com/asmeneses/ProyectoFinal/wiki/Flujo-De-Trabajo)
 
 Repositorios
 * [Infraestructura como código (IaC)](https://github.com/personal-projects-luismh92/sgil-terraform-infra)
