@@ -22,6 +22,8 @@ Repositorios
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
 * [Estrategia de versionamiento](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/Gui%CC%81a%20de%20Control%20de%20Versiones.pdf?csf=1&web=1&e=5OqDoY)
 * [Evidencia del video semana 1](https://uniandes.voicethread.com/myvoice/thread/30199937)
+* [Evidencia del video semana 2](https://uniandes.voicethread.com/myvoice/thread/30515225)
+* [Video demostración Sprint 1]()
 
 Parametrización de integración continua / despliegue continuo
 
