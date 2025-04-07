@@ -44,4 +44,4 @@ Nota:  en el Step "Run Tests with Coverage" de cada pipeline se evidencian las p
 
 [Automatizacion E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
 
-* [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/[RETROSPECTIVA](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/RETROSPECTIVA.pdf?csf=1&web=1&e=IHvY47).pdf?csf=1&web=1&e=IHvY47)
+* [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EXGJaAjsL81ColqTjEFhaBwB3mVBaZ6v-jelTArGpKHA5A?e=OR3uzx)
