@@ -30,7 +30,7 @@ Parametrización de integración continua / despliegue continuo
 [Sgil Vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service/actions/runs/14163300881/job/39672194484)
 
 * Release burndown chart
-* Code coverage
+* [Code coverage](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/Codecoverage%20Chart.pdf?csf=1&web=1&e=RO9LwC)
 
 Nota:  en el Step "Run Tests with Coverage" de cada pipeline se evidencian las pruebas unitarias con su porcentajes en el que se están trabajando.
 
@@ -44,4 +44,4 @@ Nota:  en el Step "Run Tests with Coverage" de cada pipeline se evidencian las p
 
 [Automatizacion E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
 
-* Retrospectiva
+* [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/[RETROSPECTIVA.pdf](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/RETROSPECTIVA.pdf?csf=1&web=1&e=VV2DPa)?csf=1&web=1&e=VV2DPa)
