@@ -20,6 +20,7 @@ Repositorios
 * [Code coverage](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%202/Codecoverage%20Chart.pdf?csf=1&web=1&e=RO9LwC)
 * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EXGJaAjsL81ColqTjEFhaBwB3mVBaZ6v-jelTArGpKHA5A?e=OR3uzx)
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
+* [Estrategia de versionamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EdiS1KgtwHxDmCeFO6ng008BSevDtEEdqoNWV37QjB1HLA?e=zWjobc)
 * [Evidencia del video semana 1](https://uniandes.voicethread.com/myvoice/thread/30199937)
 
 Parametrización de integración continua / despliegue continuo
