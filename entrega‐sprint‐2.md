@@ -3,13 +3,13 @@
 
 Repositorios
 
-    [Infraestructura como código (IaC)](https://github.com/personal-projects-luismh92/sgil-terraform-infra)
-    [Libreria common services](https://github.com/personal-projects-luismh92/common-for-services)
-    [Celery Service](https://github.com/personal-projects-luismh92/sgil-celery-service)
-    [Monitoreo](https://github.com/personal-projects-luismh92/sgil-monitoreo-service)
-    [Gestion de Proveedores](https://github.com/personal-projects-luismh92/sgil-proveedores-service)
-    [Gestion de usuarios](https://github.com/personal-projects-luismh92/sgil-usuarios-service)
-    [Gestion de inventario](https://github.com/personal-projects-luismh92/sgil-inventario-service)
-    [Gestion de vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service)
-    [Pruebas Automatizadas E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
-    [Sgil Aplicación Web](https://github.com/personal-projects-luismh92/sgil-web)
+* [Infraestructura como código (IaC)](https://github.com/personal-projects-luismh92/sgil-terraform-infra)
+* [Libreria common services](https://github.com/personal-projects-luismh92/common-for-services)
+* [Celery Service](https://github.com/personal-projects-luismh92/sgil-celery-service)
+* [Monitoreo](https://github.com/personal-projects-luismh92/sgil-monitoreo-service)
+* [Gestion de Proveedores](https://github.com/personal-projects-luismh92/sgil-proveedores-service)
+* [Gestion de usuarios](https://github.com/personal-projects-luismh92/sgil-usuarios-service)
+* [Gestion de inventario](https://github.com/personal-projects-luismh92/sgil-inventario-service)
+* [Gestion de vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service)
+* [Pruebas Automatizadas E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
+* [Sgil Aplicación Web](https://github.com/personal-projects-luismh92/sgil-web)
