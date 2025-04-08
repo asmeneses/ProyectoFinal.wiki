@@ -13,3 +13,5 @@ Repositorios
 * [Gestion de vendedores](https://github.com/personal-projects-luismh92/sgil-vendedores-service)
 * [Pruebas Automatizadas E2E](https://github.com/personal-projects-luismh92/sgil-automatizacion-E2E-web)
 * [Sgil Aplicación Web](https://github.com/personal-projects-luismh92/sgil-web)
+* [Gestion de Pedidos](https://github.com/personal-projects-luismh92/sgil-pedidos-service)
+* [Gestion de Clientes](https://github.com/personal-projects-luismh92/sgil-clientes-service)
