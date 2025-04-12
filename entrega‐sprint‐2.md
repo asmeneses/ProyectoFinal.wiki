@@ -15,6 +15,5 @@ Repositorios
 * [Sgil Aplicación Web](https://github.com/personal-projects-luismh92/sgil-web)
 * [Gestion de Pedidos](https://github.com/personal-projects-luismh92/sgil-pedidos-service)
 * [Gestion de Clientes](https://github.com/personal-projects-luismh92/sgil-clientes-service)
-* [Gestion de Pedidos](https://github.com/personal-projects-luismh92/sgil-pedidos-service)
 * [Fuerza de venta Movil](https://github.com/personal-projects-luismh92/sgil-ventas-movil)
 * [Cliente Movil](https://github.com/personal-projects-luismh92/sgil-clientes-movil)
