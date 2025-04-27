@@ -18,7 +18,7 @@ Repositorios
 * [Gestion de Clientes](https://github.com/personal-projects-luismh92/sgil-clientes-service)
 * [Fuerza de venta Movil](https://github.com/personal-projects-luismh92/sgil-ventas-movil)
 * [Cliente Movil](https://github.com/personal-projects-luismh92/sgil-clientes-movil)
-* [Carga de productos masivo](https://github.com/personal-projects-luismh92/sgil-cargar-productos-masivo/tree/develop)
+* [Gestion Carga de productos masivo](https://github.com/personal-projects-luismh92/sgil-cargar-productos-masivo/tree/develop)
 
 
 Evidencias
