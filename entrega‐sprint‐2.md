@@ -32,5 +32,5 @@ Evidencias
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
 * [Estrategia de versionamiento](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Gui%CC%81a%20de%20Control%20de%20Versiones%20-%20semana%204.pdf?csf=1&web=1&e=RyHOyC)
 * [Evidencia del video semana 3](https://uniandes.voicethread.com/myvoice/thread/30622354)
-* [Evidencia del video semana 4]()
-* [Video demostración Sprint 2]()
+* [Evidencia del video semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/ETZTXhSBBwNNkAxHzzu92BcB3Ksk61XYA07l5AyadkERHg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EhvR7F)
+* [Video demostración Sprint 2](https://uniandes.voicethread.com/myvoice/thread/30689917/173158122)
