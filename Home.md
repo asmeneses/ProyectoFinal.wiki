@@ -3,6 +3,7 @@
 ## Entregas (Proyecto Integrador 2)
 ### [Sprint 1](entrega‐sprint‐1)
 ### [Sprint 2](entrega‐sprint‐2)
+### [Sprint 3](entrega‐sprint‐3)
 
 ## Entregas (Proyecto Integrador 1)
 
