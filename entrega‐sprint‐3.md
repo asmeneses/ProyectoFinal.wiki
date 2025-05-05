@@ -26,7 +26,7 @@ Evidencias
 * [Burndown Chart](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/reports/burndown?source=sidebar)
 * [Velocity chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%205/Graficas%20Progreso%20Entrega%20semana%205.xlsx?d=wa3214662a8254b46934837e69e6bc8d7&csf=1&web=1&e=hzQKC6)
 * [Value chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%205/Graficas%20Progreso%20Entrega%20semana%205.xlsx?d=wa3214662a8254b46934837e69e6bc8d7&csf=1&web=1&e=EyJ4ft)
-* [Release burndown chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%203/Graficas%20Progreso%20Entrega.xlsx?d=wb99d885c46324320b548216a64c34bc7&csf=1&web=1&e=HWzh1q&nav=MTVfezU1MEQwMDVFLUQ3NjEtNERDNC04NjQ3LUQ2Rjk3NDczM0YxMX0)
+* [Release burndown chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%205/Graficas%20Progreso%20Entrega%20semana%205.xlsx?d=wa3214662a8254b46934837e69e6bc8d7&csf=1&web=1&e=5raprV)
 * [Code coverage](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Codecoverage%20Chart.pdf?csf=1&web=1&e=5Xkxao)
 * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Retrospectiva%20Sprint%202.pdf?csf=1&web=1&e=seWyTL)
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
