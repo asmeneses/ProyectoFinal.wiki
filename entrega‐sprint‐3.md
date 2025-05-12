@@ -1,6 +1,6 @@
 * [Carpeta de semana 5 con evidencias](https://uniandes-my.sharepoint.com/:f:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%205?csf=1&web=1&e=5roS32)
 * [Carpeta de semana 6 con evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EqH2XHW4LcJIjkWOUwZmAc4BVA8ZB9BIbZAUj13r1IqZfw)
-* [Carpeta de semana 7 con evidencias]()
+* [Carpeta de semana 7 con evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EolrSOPmnptFgu_-SUu0X5oBEeKND1Lhr5Y6BWeoVd5SMg?e=8SzLrO)
 
 Repositorios
 
