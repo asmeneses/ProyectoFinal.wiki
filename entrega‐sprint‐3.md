@@ -32,6 +32,7 @@ Evidencias
 * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Retrospectiva%20Sprint%202.pdf?csf=1&web=1&e=seWyTL)
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
 * [Estrategia de versionamiento](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Gui%CC%81a%20de%20Control%20de%20Versiones%20-%20semana%204.pdf?csf=1&web=1&e=RyHOyC)
+* [Escenarios de Calidad con pruebas](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%206/Inventario%20Escenarios%20de%20Pruebas.xlsx?d=w9b74b384eeb44a0081c597aa768696df&csf=1&web=1&e=zkymEh)
 * [Evidencia del video semana 5](https://uniandes.voicethread.com/myvoice/thread/30722098/173454191)
 * [Evidencia del video semana 6]()
 * [Evidencia del video semana 7]()
