@@ -24,9 +24,9 @@ Repositorios
 Evidencias
 
 * [Burndown Chart](https://l-mendozah.atlassian.net/jira/software/projects/PFDMC/boards/4/reports/burndown?source=sidebar)
-* [Velocity chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%206/Graficas%20Progreso%20Entrega%20semana%206.xlsx?d=wc9c50adfc16b48709a193d39a946c8d8&csf=1&web=1&e=gSxVdQ&nav=MTVfe0M1NDRGNTc5LTc0NTItNEZDRi05MzJBLThDQTcwNUNDMUVGN30)
-* [Value chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%206/Graficas%20Progreso%20Entrega%20semana%206.xlsx?d=wc9c50adfc16b48709a193d39a946c8d8&csf=1&web=1&e=rn0wgD&nav=MTVfezQxODRDNUZFLTA4RjctNEUzQy1CNTc0LTQ0RkIzMUY1QTc5NX0)
-* [Release burndown chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%205/Graficas%20Progreso%20Entrega%20semana%205.xlsx?d=wa3214662a8254b46934837e69e6bc8d7&csf=1&web=1&e=SVgql6&nav=MTVfezU1MEQwMDVFLUQ3NjEtNERDNC04NjQ3LUQ2Rjk3NDczM0YxMX0)
+* [Velocity chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Graficas%20Progreso%20Entrega%20semana%207.xlsx?d=w2ba79cc8ee684f27a73d56a597af397c&csf=1&web=1&e=9OyBJj&nav=MTVfe0M1NDRGNTc5LTc0NTItNEZDRi05MzJBLThDQTcwNUNDMUVGN30)
+* [Value chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Graficas%20Progreso%20Entrega%20semana%207.xlsx?d=w2ba79cc8ee684f27a73d56a597af397c&csf=1&web=1&e=Mlh1K6&nav=MTVfezQxODRDNUZFLTA4RjctNEUzQy1CNTc0LTQ0RkIzMUY1QTc5NX0)
+* [Release burndown chart](https://uniandes-my.sharepoint.com/:x:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Graficas%20Progreso%20Entrega%20semana%207.xlsx?d=w2ba79cc8ee684f27a73d56a597af397c&csf=1&web=1&e=wafSoJ&nav=MTVfezU1MEQwMDVFLUQ3NjEtNERDNC04NjQ3LUQ2Rjk3NDczM0YxMX0)
 * [Code coverage](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%204/Codecoverage%20Chart.pdf?csf=1&web=1&e=5Xkxao)
 * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/Ee59fOH-dNhHhBJsUz46xrEB03Yu2jnCQdHFhzRASM6pvg?e=cSVzr1)
 * [Evidencias de estrategias Devops](https://github.com/personal-projects-luismh92/sgil-proveedores-service/blob/main/.github/workflows/deployment.yml)
