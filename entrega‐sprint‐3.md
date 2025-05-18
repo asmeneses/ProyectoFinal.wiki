@@ -37,3 +37,15 @@ Evidencias
 * [Evidencia del video semana 6](https://uniandes.voicethread.com/myvoice/thread/30756287/173733625)
 * [Evidencia del video semana 7]()
 * [Video demostración Sprint 3]()
+
+Documentación Entrega Final
+
+[Stack tecnologico](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EXhsfvOj5GlDkYxjYsORjYMBJ8K3aNmAWwh9w8XDY4NPKQ?e=vcT0KH) 
+
+[Patrones y tacticas (PDF)](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Documentaci%C3%B3n%20proyecto%20final/Patrones%20y%20tacticas.pdf?csf=1&web=1&e=gauyNA) 
+
+[Patrones y tacticas (PPT)](https://uniandes-my.sharepoint.com/:p:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Documentaci%C3%B3n%20proyecto%20final/Patrones%20y%20tacticas.pptx?d=w33a6fd93cf414483af8c4ec76c2f3b41&csf=1&web=1&e=41r8N6) 
+
+[Guia usuario final (PDF)](https://uniandes-my.sharepoint.com/:b:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Documentaci%C3%B3n%20proyecto%20final/Gu%C3%ADa%20de%20Usuario%20para%20aplicaci%C3%B3n%20SGIL.pdf?csf=1&web=1&e=28U5aq) 
+
+[Guia usuario final (WORD)](https://uniandes-my.sharepoint.com/:w:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4501-2025-11-proyecto-final-2/Semana%207/Documentaci%C3%B3n%20proyecto%20final/Gu%C3%ADa%20de%20Usuario%20para%20aplicaci%C3%B3n%20SGIL.docx?d=w95f359122b99492b8ab24e9f1357da36&csf=1&web=1&e=686j6N)
